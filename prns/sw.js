@@ -1,6 +1,6 @@
 // PRNS Calls: keeps the app's own start page and icons on the phone so the app opens quickly.
 // Everything the portal shows comes fresh from the server every time; nothing about calls or contacts is stored here.
-var CACHE = 'prns-calls-v2';
+var CACHE = 'prns-calls-v3';
 var FILES = ['/prns/', '/prns/index.html', '/prns/manifest.webmanifest', '/prns/icon-192.png', '/prns/icon-512.png', '/prns/apple-touch-icon.png'];
 self.addEventListener('install', function (e) { e.waitUntil(caches.open(CACHE).then(function (c) { return c.addAll(FILES); }).then(function () { return self.skipWaiting(); })); });
 self.addEventListener('activate', function (e) {
